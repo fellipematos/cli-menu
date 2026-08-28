@@ -1,3 +1,5 @@
+
+
 # cli-Menu
 Simples menu para utilizar em suas aplicações CLI.
 _Código simples e comentado, para futuras atualizações_
@@ -13,7 +15,7 @@ $ python -m pip install -r requirements.txt
 Clone o repositório do git, acesse a pasta src (pasta que contém os arquivos .py), execute o arquivo principal **main.py**
 
 ```bash
-git clone https://github.com/fellipematos/simple-menu-cli
+git clone https://github.com/fellipematos/cli-menu
 cd cli-menu/src
 python main.py
 ```
